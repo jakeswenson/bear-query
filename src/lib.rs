@@ -327,7 +327,7 @@ impl Default for SortOrder {
 }
 
 impl SortOrder {
-  fn to_sql(&self) -> &'static str {
+  fn to_sql(self) -> &'static str {
     match self {
       SortOrder::Desc(SortOn::Modified) => "modified DESC",
       SortOrder::Asc(SortOn::Modified) => "modified ASC",
